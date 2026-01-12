@@ -1,0 +1,13 @@
+# Video Processing Tool Dependencies
+# Python 3.10+ required
+
+# GUI Framework
+PyQt6>=6.6.0
+PyQt6-Qt6>=6.6.0
+
+# Image Processing (for preview)
+Pillow>=10.0.0
+
+# Utility
+python-dotenv>=1.0.0
+
